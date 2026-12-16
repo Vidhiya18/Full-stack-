@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Brew Bliss | Coffee Advertisement</title>
+</head>
+
+<body bgcolor="#FFF8ED">
+
+    <center>
+        <h1>☕ BREW BLISS</h1>
+        <h3>MORE THAN COFFEE, IT'S A FEELING.</h3>
+        <hr width="85%">
+
+        <h2>WAKE UP TO SOMETHING WONDERFUL!</h2>
+
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
+             alt="Premium Coffee"
+             width="450"
+             height="300">
+
+        <h1>YOUR PERFECT CUP IS WAITING.</h1>
+
+        <p>
+            Every morning deserves a beautiful beginning.
+            Experience the rich aroma, smooth taste and
+            unforgettable flavour of Brew Bliss.
+        </p>
+
+        <h2>WHY CHOOSE BREW BLISS?</h2>
+
+        <p>Rich and authentic coffee flavour</p>
+        <p>Carefully selected coffee beans</p>
+        <p>Freshness in every sip</p>
+        <p>Made for your special moments</p>
+
+        <hr width="60%">
+
+        <h1>EXCLUSIVE LAUNCH OFFER!</h1>
+
+        <h2>BUY 1 GET 1 FREE</h2>
+
+        <p>Start your coffee journey with us today!</p>
+
+        <h2>ORDER NOW</h2>
+
+        <p>
+            Website: www.brewbliss.com<br>
+            Email: hello@brewbliss.com<br>
+            Contact: 1234567809
+        </p>
+
+        <h3>BREW YOUR MOMENT. LIVE YOUR BLISS.</h3>
+
+        <hr width="85%">
+
+    </center>
+
+</body>
+</html>
